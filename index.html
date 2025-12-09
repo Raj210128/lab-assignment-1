@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raj Vardhan - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Raj Vardhan</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#biodata">Bio-Data</a></li>
+            <li><a href="#resume">Resume</a></li>
+        </ul>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+
+    <section id="home" class="page-section">
+        <div class="hero-container">
+            <h1 class="fade-in-up">Hello, I'm Raj Vardhan</h1>
+            <p class="fade-in-up delay">Computer Science Engineering Student | Web Developer</p>
+            <div class="btn-group fade-in-up delay-2">
+                <button class="btn" onclick="navigateTo('biodata')">View Bio-Data</button>
+                <button class="btn outline" onclick="navigateTo('resume')">See Full Resume</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="biodata" class="page-section hidden">
+        <div class="container">
+            <h1 class="typing-effect">Bio-Data</h1>
+            
+            <div class="bio-card">
+                <h2>Personal Details</h2>
+                <ul>
+                    <li><strong>Name:</strong> Raj Vardhan</li>
+                    <li><strong>Date of Birth:</strong> 10 July 2004</li>
+                    <li><strong>Gender:</strong> Male</li>
+                    <li><strong>Nationality:</strong> Indian</li>
+                    <li><strong>Religion:</strong> Hindu</li>
+                </ul>
+            </div>
+
+            <div class="bio-card">
+                <h2>Family Details</h2>
+                <ul>
+                    <li><strong>Father’s Name:</strong> Ramesh Kumar</li>
+                    <li><strong>Mother’s Name:</strong> Sunita Devi</li>
+                    <li><strong>Father’s Occupation:</strong> Govt. Employee</li>
+                </ul>
+            </div>
+
+            <div class="bio-card">
+                <h2>Contact Details</h2>
+                <ul>
+                    <li><strong>Email:</strong> rv9000@gmail.com</li>
+                    <li><strong>Phone:</strong> 9876543210</li>
+                    <li><strong>Address:</strong> Patna, Bihar</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="page-section hidden">
+        <div class="container">
+            <h1 style="text-align:center; margin-bottom:20px;">Curriculum Vitae</h1>
+
+            <div class="resume-block">
+                <h2>Professional Summary</h2>
+                <p>A highly motivated Computer Science Engineering student with strong interest in software development, web technologies, and problem-solving. Skilled in building responsive web apps, writing clean code, and applying data structures and algorithms for efficient solutions. Eager to contribute to real-world projects and learn from industry professionals.</p>
+            </div>
+
+            <div class="resume-block">
+                <h2>Education</h2>
+                <ul>
+                    <li>
+                        <strong>B.E. in Computer Science Engineering</strong> — 2022–2026<br>
+                        Bangalore Institute of Technology
+                    </li>
+                    <li style="margin-top:10px;"><strong>12th Grade (Science)</strong> — 85%</li>
+                    <li><strong>10th Grade</strong> — 90%</li>
+                </ul>
+            </div>
+
+            <div class="resume-block">
+                <h2>Technical Skills</h2>
+                <div class="skill-container">
+                    <p><strong>Frontend:</strong> HTML, CSS, JavaScript</p>
+                    <div class="progress-bar"><div class="fill" style="width: 90%"></div></div>
+                </div>
+                <div class="skill-container">
+                    <p><strong>Backend & Programming:</strong> Python, C, PHP</p>
+                    <div class="progress-bar"><div class="fill" style="width: 75%"></div></div>
+                </div>
+                <div class="skill-container">
+                    <p><strong>Database:</strong> MySQL, DBMS Concepts</p>
+                    <div class="progress-bar"><div class="fill" style="width: 80%"></div></div>
+                </div>
+                <p style="margin-top:10px;"><strong>Core CS:</strong> OOP, Operating Systems, Computer Networks</p>
+                <p><strong>Tools:</strong> Git & GitHub, VS Code</p>
+            </div>
+
+            <div class="resume-block">
+                <h2>Projects</h2>
+                <ul style="list-style-type: square; padding-left: 20px;">
+                    <li style="margin-bottom:10px;">
+                        <strong>Portfolio Website:</strong> Designed a personal website showcasing skills, achievements, and contact details using HTML, CSS, and JavaScript.
+                    </li>
+                    <li style="margin-bottom:10px;">
+                        <strong>Task Manager App:</strong> Built a simple to-do and task management app with add, delete, and filter features using JavaScript.
+                    </li>
+                    <li>
+                        <strong>Student Result Analyzer (Python):</strong> Created a Python-based result calculator for generating grade reports from user input.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="resume-block">
+                <h2>Experience & Certifications</h2>
+                <h3>Internships</h3>
+                <ul>
+                    <li><strong>Web Development Intern (Academic Project):</strong> Developed mini web modules as part of coursework; practiced clean UI design and responsive layouts.</li>
+                </ul>
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #ddd;">
+                <h3>Certifications</h3>
+                <ul>
+                    <li>Python Basics — Coursera</li>
+                    <li>Web Development Bootcamp — Udemy</li>
+                    <li>Git & GitHub for Beginners — YouTube/FreeCodeCamp</li>
+                </ul>
+            </div>
+
+            <div class="resume-block">
+                <h2>Achievements & Soft Skills</h2>
+                <ul>
+                    <li>Top performer in school science exhibitions</li>
+                    <li>Participated in coding competitions and hackathon practice events</li>
+                </ul>
+                <h3 style="margin-top:15px;">Soft Skills</h3>
+                <p>Communication • Teamwork • Time Management • Problem Solving</p>
+                
+                <h3 style="margin-top:15px;">Languages Known</h3>
+                <p>English, Hindi</p>
+                
+                <h3 style="margin-top:15px;">Hobbies</h3>
+                <p>Reading, Travelling, Music</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Raj Vardhan | Web Programming Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
